@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Firewall Simulator interface preview</title>
+  <desc id="desc">Original packet filtering preview for the Firewall Simulator project.</desc>
+  <rect width="1200" height="800" fill="#071019"/>
+  <rect x="116" y="96" width="968" height="608" rx="34" fill="#0b1018" stroke="#fff" stroke-opacity=".14"/>
+  <rect x="166" y="148" width="868" height="70" rx="22" fill="#fff" fill-opacity=".055"/>
+  <rect x="204" y="174" width="166" height="18" rx="9" fill="#fff" fill-opacity=".72"/>
+  <rect x="820" y="166" width="142" height="34" rx="17" fill="#36c5f0"/>
+  <rect x="166" y="270" width="270" height="344" rx="26" fill="#fff" fill-opacity=".045"/>
+  <rect x="764" y="270" width="270" height="344" rx="26" fill="#fff" fill-opacity=".045"/>
+  <rect x="506" y="252" width="188" height="384" rx="94" fill="#36c5f0" fill-opacity=".12" stroke="#36c5f0" stroke-opacity=".45"/>
+  <path d="M600 334c52 24 86 24 116 0v102c0 84-44 133-116 164-72-31-116-80-116-164V334c30 24 64 24 116 0Z" fill="#36c5f0" fill-opacity=".22" stroke="#36c5f0" stroke-width="5"/>
+  <path d="M556 452h88" stroke="#36c5f0" stroke-width="8" stroke-linecap="round"/>
+  <path d="M600 408v88" stroke="#36c5f0" stroke-width="8" stroke-linecap="round"/>
+  <g fill="none" stroke-width="7" stroke-linecap="round">
+    <path d="M240 352h198" stroke="#58d68d"/>
+    <path d="M240 438h198" stroke="#58d68d"/>
+    <path d="M240 524h198" stroke="#ef5b6d"/>
+    <path d="M762 352h198" stroke="#58d68d"/>
+    <path d="M762 438h198" stroke="#ef5b6d"/>
+    <path d="M762 524h198" stroke="#58d68d"/>
+  </g>
+  <g fill="#fff" fill-opacity=".55">
+    <rect x="240" y="374" width="136" height="12" rx="6"/>
+    <rect x="240" y="460" width="118" height="12" rx="6"/>
+    <rect x="240" y="546" width="148" height="12" rx="6"/>
+    <rect x="762" y="374" width="136" height="12" rx="6"/>
+    <rect x="762" y="460" width="118" height="12" rx="6"/>
+    <rect x="762" y="546" width="148" height="12" rx="6"/>
+  </g>
+</svg>

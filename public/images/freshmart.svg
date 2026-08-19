@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">FreshMart interface preview</title>
+  <desc id="desc">Original dashboard-style preview for the FreshMart grocery ordering project.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#06111f"/>
+      <stop offset="1" stop-color="#0b2018"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#36c5f0"/>
+      <stop offset="1" stop-color="#58d68d"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect x="90" y="88" width="1020" height="624" rx="36" fill="#0b1018" stroke="#ffffff" stroke-opacity=".14"/>
+  <rect x="132" y="132" width="936" height="70" rx="22" fill="#ffffff" fill-opacity=".06"/>
+  <circle cx="176" cy="167" r="16" fill="url(#accent)"/>
+  <rect x="212" y="153" width="152" height="16" rx="8" fill="#fff" fill-opacity=".72"/>
+  <rect x="838" y="148" width="184" height="38" rx="19" fill="#36c5f0"/>
+  <rect x="132" y="246" width="278" height="370" rx="28" fill="#ffffff" fill-opacity=".05"/>
+  <rect x="456" y="246" width="278" height="370" rx="28" fill="#ffffff" fill-opacity=".05"/>
+  <rect x="780" y="246" width="278" height="370" rx="28" fill="#ffffff" fill-opacity=".05"/>
+  <rect x="166" y="282" width="210" height="132" rx="24" fill="#58d68d" fill-opacity=".16"/>
+  <rect x="490" y="282" width="210" height="132" rx="24" fill="#36c5f0" fill-opacity=".15"/>
+  <rect x="814" y="282" width="210" height="132" rx="24" fill="#f6c85f" fill-opacity=".16"/>
+  <rect x="166" y="452" width="178" height="18" rx="9" fill="#fff" fill-opacity=".78"/>
+  <rect x="490" y="452" width="154" height="18" rx="9" fill="#fff" fill-opacity=".78"/>
+  <rect x="814" y="452" width="174" height="18" rx="9" fill="#fff" fill-opacity=".78"/>
+  <rect x="166" y="500" width="126" height="36" rx="18" fill="url(#accent)"/>
+  <rect x="490" y="500" width="126" height="36" rx="18" fill="url(#accent)"/>
+  <rect x="814" y="500" width="126" height="36" rx="18" fill="url(#accent)"/>
+  <path d="M207 350c28-44 64-44 91 0 12-26 40-30 58-7v42H177v-36c9-11 20-11 30 1Z" fill="#58d68d"/>
+  <path d="M529 333h132v54H529z" fill="#36c5f0"/>
+  <path d="M844 386h150l-20-76H864z" fill="#f6c85f"/>
+</svg>
