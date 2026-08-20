@@ -3,6 +3,7 @@ import Hero from "./components/Hero.jsx";
 import About from "./components/About.jsx";
 import Skills from "./components/Skills.jsx";
 import Projects from "./components/Projects.jsx";
+import ProjectTimeline from "./components/ProjectTimeline.jsx";
 import Education from "./components/Education.jsx";
 import Contact from "./components/Contact.jsx";
 import Footer from "./components/Footer.jsx";
@@ -16,6 +17,7 @@ export default function App() {
         <About />
         <Skills />
         <Projects />
+        <ProjectTimeline />
         <Education />
         <Contact />
       </main>
