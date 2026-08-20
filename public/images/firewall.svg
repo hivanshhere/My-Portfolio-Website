@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="Firewall Simulator project visual">
+  <rect width="900" height="540" fill="#060a12"/>
+  <rect x="92" y="76" width="716" height="388" rx="18" fill="#0c1422" stroke="#1b2a3e"/>
+  <path d="M450 124l190 72v110c0 99-74 151-190 188-116-37-190-89-190-188V196l190-72Z" fill="#101f2f" stroke="#24d3ee" stroke-width="5"/>
+  <path d="M450 172l116 44v78c0 58-41 93-116 119-75-26-116-61-116-119v-78l116-44Z" fill="#132b3e"/>
+  <path d="M395 285l38 38 82-94" fill="none" stroke="#35ef8f" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M120 180h130M120 260h150M120 340h130M650 180h130M630 260h150M650 340h130" stroke="#4f8cff" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="250" cy="180" r="13" fill="#24d3ee"/>
+  <circle cx="270" cy="260" r="13" fill="#ff6b6b"/>
+  <circle cx="250" cy="340" r="13" fill="#24d3ee"/>
+  <circle cx="650" cy="180" r="13" fill="#24d3ee"/>
+  <circle cx="630" cy="260" r="13" fill="#35ef8f"/>
+  <circle cx="650" cy="340" r="13" fill="#ff6b6b"/>
+</svg>

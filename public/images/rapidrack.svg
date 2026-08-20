@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="RapidRack project visual">
+  <rect width="900" height="540" fill="#071019"/>
+  <rect x="80" y="76" width="740" height="388" rx="18" fill="#0c1724" stroke="#1b2a3e"/>
+  <g fill="#12283a" stroke="#29435f">
+    <rect x="135" y="130" width="120" height="94" rx="10"/>
+    <rect x="295" y="130" width="120" height="94" rx="10"/>
+    <rect x="455" y="130" width="120" height="94" rx="10"/>
+    <rect x="615" y="130" width="120" height="94" rx="10"/>
+    <rect x="135" y="300" width="120" height="94" rx="10"/>
+    <rect x="295" y="300" width="120" height="94" rx="10"/>
+    <rect x="455" y="300" width="120" height="94" rx="10"/>
+    <rect x="615" y="300" width="120" height="94" rx="10"/>
+  </g>
+  <path d="M195 224v76M255 177h40M415 177h40M575 177h40M195 347h100M415 347h40M575 347h40M675 224v76" fill="none" stroke="#24d3ee" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="195" cy="177" r="16" fill="#24d3ee"/>
+  <circle cx="355" cy="177" r="16" fill="#4f8cff"/>
+  <circle cx="515" cy="177" r="16" fill="#24d3ee"/>
+  <circle cx="675" cy="177" r="16" fill="#4f8cff"/>
+  <circle cx="195" cy="347" r="16" fill="#4f8cff"/>
+  <circle cx="355" cy="347" r="16" fill="#24d3ee"/>
+  <circle cx="515" cy="347" r="16" fill="#4f8cff"/>
+  <circle cx="675" cy="347" r="16" fill="#24d3ee"/>
+  <rect x="330" y="244" width="240" height="42" rx="21" fill="#24d3ee"/>
+  <text x="450" y="271" text-anchor="middle" font-family="Inter, Arial" font-size="22" font-weight="700" fill="#071019">Shortest Path</text>
+</svg>

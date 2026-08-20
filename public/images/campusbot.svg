@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="CampusBot project visual">
+  <rect width="900" height="540" fill="#060a12"/>
+  <rect x="95" y="75" width="710" height="390" rx="18" fill="#0c1422" stroke="#1b2a3e"/>
+  <rect x="130" y="112" width="185" height="316" rx="14" fill="#101b2b"/>
+  <rect x="350" y="120" width="300" height="54" rx="18" fill="#12283a"/>
+  <rect x="430" y="205" width="320" height="54" rx="18" fill="#173047"/>
+  <rect x="350" y="292" width="355" height="54" rx="18" fill="#12283a"/>
+  <rect x="350" y="382" width="400" height="40" rx="20" fill="#0a101b" stroke="#1b2a3e"/>
+  <circle cx="222" cy="192" r="56" fill="#24d3ee"/>
+  <rect x="178" y="262" width="88" height="88" rx="22" fill="#4f8cff"/>
+  <circle cx="202" cy="192" r="8" fill="#071019"/>
+  <circle cx="242" cy="192" r="8" fill="#071019"/>
+  <path d="M202 218c15 14 30 14 45 0" fill="none" stroke="#071019" stroke-width="8" stroke-linecap="round"/>
+  <rect x="374" y="141" width="170" height="11" rx="6" fill="#e7f8ff"/>
+  <rect x="455" y="226" width="230" height="11" rx="6" fill="#e7f8ff"/>
+  <rect x="374" y="313" width="250" height="11" rx="6" fill="#e7f8ff"/>
+  <circle cx="724" cy="402" r="12" fill="#24d3ee"/>
+</svg>
