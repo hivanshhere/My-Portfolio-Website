@@ -9,6 +9,12 @@ const contacts = [
   { label: "GitHub", value: "github.com/hivanshhere", href: "https://github.com/hivanshhere", icon: Github },
 ];
 
+const emailConfig = {
+  serviceId: import.meta.env.VITE_EMAILJS_SERVICE_ID || "service_4qoaca9",
+  templateId: import.meta.env.VITE_EMAILJS_TEMPLATE_ID || "template_5aject3",
+  publicKey: import.meta.env.VITE_EMAILJS_PUBLIC_KEY || "JHRifGBstffcUJ1Bq",
+};
+
 export default function Contact() {
   const [status, setStatus] = useState("");
   const [sending, setSending] = useState(false);
@@ -18,19 +24,34 @@ export default function Contact() {
     const form = event.currentTarget;
     setStatus("");
 
-    const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
-    const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
-    const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+    const formData = new FormData(form);
+    const name = formData.get("name")?.toString().trim();
+    const email = formData.get("email")?.toString().trim();
+    const message = formData.get("message")?.toString().trim();
 
-    if (!serviceId || !templateId || !publicKey) {
-      setStatus("EmailJS credentials are not configured yet. Your form is ready once the environment variables are added.");
-      form.reset();
+    if (!name || !email || !message) {
+      setStatus("Please fill in your name, email, and message.");
       return;
     }
 
     setSending(true);
     try {
-      await emailjs.sendForm(serviceId, templateId, form, { publicKey });
+      await emailjs.send(
+        emailConfig.serviceId,
+        emailConfig.templateId,
+        {
+          name,
+          from_name: name,
+          user_name: name,
+          email,
+          from_email: email,
+          reply_to: email,
+          user_email: email,
+          message,
+          to_name: "Vansh Mittal",
+        },
+        { publicKey: emailConfig.publicKey },
+      );
       setStatus("Message sent successfully.");
       form.reset();
     } catch {
@@ -73,7 +94,7 @@ export default function Contact() {
               <label className="block">
                 <span className="mb-2 block text-sm font-semibold text-slate-200">Name</span>
                 <input
-                  name="from_name"
+                  name="name"
                   required
                   className="min-h-12 w-full rounded-md border border-line bg-ink px-4 text-white transition placeholder:text-slate-500 focus:border-cyan"
                   placeholder="Your name"
@@ -83,7 +104,7 @@ export default function Contact() {
                 <span className="mb-2 block text-sm font-semibold text-slate-200">Email</span>
                 <input
                   type="email"
-                  name="reply_to"
+                  name="email"
                   required
                   className="min-h-12 w-full rounded-md border border-line bg-ink px-4 text-white transition placeholder:text-slate-500 focus:border-cyan"
                   placeholder="you@example.com"
