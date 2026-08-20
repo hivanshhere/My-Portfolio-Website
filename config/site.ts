@@ -6,7 +6,8 @@ export const siteConfig = {
   url: "https://github.com/hivanshhere",
   github: "https://github.com/hivanshhere",
   linkedin: process.env.NEXT_PUBLIC_LINKEDIN_URL || "",
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "",
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "mittalvansh2693@gmail.com",
+  phone: process.env.NEXT_PUBLIC_CONTACT_PHONE || "7080243355",
   resume: "/resume/Vansh-Mittal-Resume.pdf",
   repoLiveUrls: {
     freshmart: "",
@@ -16,4 +17,4 @@ export const siteConfig = {
   }
 } as const;
 
-export type SocialKey = "github" | "linkedin" | "email";
+export type SocialKey = "github" | "linkedin" | "email" | "phone";

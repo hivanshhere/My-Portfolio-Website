@@ -1,7 +1,8 @@
 "use client";
 
-import { ArrowDown, Download, Github, Linkedin, Mail } from "lucide-react";
+import { ArrowDown, Code2, Database, Download, Github, Linkedin, Mail, Phone, Sparkles } from "lucide-react";
 import { motion } from "framer-motion";
+import Image from "next/image";
 import Link from "next/link";
 import { siteConfig } from "@/config/site";
 
@@ -34,36 +35,59 @@ export default function Hero() {
             <SocialLink href={siteConfig.github} label="GitHub" icon={<Github size={18} />} />
             <SocialLink href={siteConfig.linkedin} label="LinkedIn" icon={<Linkedin size={18} />} />
             <SocialLink href={siteConfig.email ? `mailto:${siteConfig.email}` : ""} label="Email" icon={<Mail size={18} />} />
+            <SocialLink href={siteConfig.phone ? `tel:${siteConfig.phone}` : ""} label="Phone" icon={<Phone size={18} />} />
           </div>
         </motion.div>
         <motion.div
-          className="glass rounded-[2rem] p-5"
+          className="glass relative overflow-hidden rounded-[2rem] p-5"
           initial={{ opacity: 0, scale: 0.96 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.55, delay: 0.1 }}
         >
-          <div className="rounded-[1.5rem] border border-white/10 bg-ink p-5">
-            <div className="mb-5 flex gap-2">
-              <span className="h-3 w-3 rounded-full bg-rose-400" />
-              <span className="h-3 w-3 rounded-full bg-amber-300" />
-              <span className="h-3 w-3 rounded-full bg-emerald-400" />
+          <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(54,197,240,0.24),transparent_34%),radial-gradient(circle_at_80%_70%,rgba(79,140,255,0.18),transparent_30%)]" />
+          <div className="relative overflow-hidden rounded-[1.5rem] border border-white/10 bg-ink">
+            <div className="relative aspect-[4/3]">
+              <Image
+                src="/images/hero-showcase.svg"
+                alt="Polished developer workspace illustration for Vansh Mittal"
+                fill
+                priority
+                className="object-cover"
+                sizes="(min-width: 1024px) 42vw, 100vw"
+              />
+              <div className="absolute inset-x-5 bottom-5 rounded-2xl border border-white/10 bg-ink/72 p-4 backdrop-blur-md">
+                <div className="flex items-center justify-between gap-4">
+                  <div>
+                    <p className="text-xs uppercase tracking-[0.16em] text-cyan">Portfolio Focus</p>
+                    <p className="mt-1 font-display text-xl font-semibold text-white">Real software projects</p>
+                  </div>
+                  <span className="inline-flex h-11 w-11 items-center justify-center rounded-full bg-cyan text-ink">
+                    <Sparkles size={19} />
+                  </span>
+                </div>
+              </div>
             </div>
-            <pre className="whitespace-pre-wrap font-mono text-sm leading-7 text-slate-300">
-              <code>{`vansh@portfolio:~$ whoami
-Vansh Mittal
-Full Stack Developer
-AI & Data Science
-
-vansh@portfolio:~$ projects
-> FreshMart
-> CampusBot
-> RapidRack
-> Firewall Simulator`}</code>
-            </pre>
+            <div className="grid gap-3 border-t border-white/10 p-4 sm:grid-cols-3">
+              <HeroMetric icon={<Code2 size={16} />} label="Full Stack" value="Web Apps" />
+              <HeroMetric icon={<Database size={16} />} label="Data" value="MongoDB + MySQL" />
+              <HeroMetric icon={<Sparkles size={16} />} label="AI" value="Gemini API" />
+            </div>
           </div>
         </motion.div>
       </div>
     </section>
+  );
+}
+
+function HeroMetric({ icon, label, value }: { icon: React.ReactNode; label: string; value: string }) {
+  return (
+    <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-3">
+      <div className="flex items-center gap-2 text-cyan">
+        {icon}
+        <span className="text-xs font-semibold uppercase tracking-[0.14em]">{label}</span>
+      </div>
+      <p className="mt-2 text-sm font-medium text-white">{value}</p>
+    </div>
   );
 }
 

@@ -1,4 +1,4 @@
-import { Github, Linkedin, Mail } from "lucide-react";
+import { Github, Linkedin, Mail, Phone } from "lucide-react";
 import Link from "next/link";
 import MotionSection from "@/components/MotionSection";
 import SectionHeader from "@/components/SectionHeader";
@@ -16,6 +16,7 @@ export default function Contact() {
               <ContactLink href={siteConfig.github} label="GitHub" icon={<Github size={18} />} />
               <ContactLink href={siteConfig.linkedin} label="LinkedIn" icon={<Linkedin size={18} />} />
               <ContactLink href={siteConfig.email ? `mailto:${siteConfig.email}` : ""} label="Email" icon={<Mail size={18} />} />
+              <ContactLink href={siteConfig.phone ? `tel:${siteConfig.phone}` : ""} label="Phone" icon={<Phone size={18} />} />
             </div>
           </div>
           <form className="glass rounded-3xl p-6" aria-label="Contact form">

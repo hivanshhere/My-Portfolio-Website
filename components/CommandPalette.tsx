@@ -1,6 +1,6 @@
 "use client";
 
-import { Download, Github, Linkedin, Mail, Search, X } from "lucide-react";
+import { Download, Github, Linkedin, Mail, Phone, Search, X } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import { siteConfig } from "@/config/site";
 
@@ -28,6 +28,7 @@ export default function CommandPalette() {
       { label: "GitHub", href: siteConfig.github, external: true, icon: <Github size={16} /> },
       { label: "LinkedIn", href: siteConfig.linkedin, external: true, icon: <Linkedin size={16} />, disabled: !siteConfig.linkedin },
       { label: "Email", href: siteConfig.email ? `mailto:${siteConfig.email}` : "", icon: <Mail size={16} />, disabled: !siteConfig.email },
+      { label: "Phone", href: siteConfig.phone ? `tel:${siteConfig.phone}` : "", icon: <Phone size={16} />, disabled: !siteConfig.phone },
       { label: "Download Resume", href: siteConfig.resume, icon: <Download size={16} /> }
     ],
     []
