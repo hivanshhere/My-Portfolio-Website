@@ -82,7 +82,7 @@ export default function ProjectModal({ project, onClose }) {
               {project.liveUrl ? (
                 <a href={project.liveUrl} target="_blank" rel="noreferrer" className="btn-primary">
                   <ExternalLink size={17} aria-hidden="true" />
-                  Live Demo
+                  Live Website
                 </a>
               ) : null}
             </div>
