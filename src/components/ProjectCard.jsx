@@ -2,14 +2,22 @@ import { motion } from "framer-motion";
 import { ExternalLink, Github } from "lucide-react";
 
 export default function ProjectCard({ project, onOpen }) {
+  const handlePointerMove = (event) => {
+    const rect = event.currentTarget.getBoundingClientRect();
+    event.currentTarget.style.setProperty("--mx", `${event.clientX - rect.left}px`);
+    event.currentTarget.style.setProperty("--my", `${event.clientY - rect.top}px`);
+  };
+
   return (
     <motion.article
       layout
-      whileHover={{ y: -6 }}
-      className={`group rounded-md border border-line bg-panel/80 shadow-glow transition hover:border-cyan/60 ${
+      whileHover={{ y: -8 }}
+      onPointerMove={handlePointerMove}
+      className={`card-spotlight group rounded-md border border-line bg-panel/80 shadow-glow transition hover:border-cyan/60 ${
         project.featured ? "lg:col-span-2" : ""
       }`}
     >
+      <div className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-cyan/70 to-transparent opacity-0 transition group-hover:opacity-100" />
       <button type="button" onClick={() => onOpen(project)} className="block w-full p-0 text-left" aria-label={`Open details for ${project.title}`}>
         <div className={`grid gap-0 ${project.featured ? "lg:grid-cols-[0.95fr_1.05fr]" : ""}`}>
           <div className="overflow-hidden rounded-t-md bg-white/[0.03] lg:rounded-l-md lg:rounded-tr-none">
@@ -32,7 +40,7 @@ export default function ProjectCard({ project, onOpen }) {
             <p className="mt-3 line-clamp-4 leading-7 text-slate-300">{project.description}</p>
             <div className="mt-5 flex flex-wrap gap-2">
               {project.technologies.slice(0, project.featured ? 8 : 5).map((tech) => (
-                <span key={tech} className="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1.5 text-xs font-semibold text-slate-200">
+                <span key={tech} className="rounded-md border border-white/10 bg-white/[0.04] px-2.5 py-1.5 text-xs font-semibold text-slate-200 transition group-hover:border-cyan/20">
                   {tech}
                 </span>
               ))}

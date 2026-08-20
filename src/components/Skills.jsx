@@ -13,6 +13,12 @@ const icons = {
 };
 
 export default function Skills() {
+  const handlePointerMove = (event) => {
+    const rect = event.currentTarget.getBoundingClientRect();
+    event.currentTarget.style.setProperty("--mx", `${event.clientX - rect.left}px`);
+    event.currentTarget.style.setProperty("--my", `${event.clientY - rect.top}px`);
+  };
+
   return (
     <section id="skills">
       <div className="section-shell">
@@ -30,7 +36,8 @@ export default function Skills() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.25 }}
                 transition={{ duration: 0.35, delay: index * 0.04 }}
-                className="rounded-md border border-line bg-panel/70 p-5 transition hover:-translate-y-1 hover:border-cyan/60"
+                onPointerMove={handlePointerMove}
+                className="card-spotlight rounded-md border border-line bg-panel/70 p-5 transition hover:-translate-y-1 hover:border-cyan/60"
               >
                 <div className="flex items-center gap-3">
                   <Icon className="text-cyan" size={22} aria-hidden="true" />

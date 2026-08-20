@@ -4,11 +4,11 @@ export const projects = [
     number: "01",
     title: "FreshMart — Online Grocery Ordering System",
     description:
-      "A full-stack web application designed to help local grocery stores digitize their business and allow customers to browse products, manage carts, save addresses, and place grocery orders online.",
+      "A full-stack grocery platform that brings local stores online, enabling customers to discover products, manage carts, save addresses, and place orders while giving store owners complete control over their products and inventory.",
     problem:
-      "Local grocery stores need a practical way to manage online ordering without losing store-specific inventory, delivery, and customer workflows.",
+      "Local grocery stores often rely on offline ordering and manual inventory management, making it difficult to reach customers online and manage orders efficiently.",
     solution:
-      "FreshMart connects customers and store owners through a role-based ordering platform with product management, carts, addresses, reviews, and local delivery logic.",
+      "FreshMart provides a unified platform where customers can shop from local stores while owners manage products, inventory, orders, and delivery through a streamlined digital workflow.",
     technologies: [
       "HTML",
       "CSS",
@@ -36,7 +36,7 @@ export const projects = [
     ],
     concepts: ["Authentication", "REST API design", "File uploads", "MongoDB data modeling"],
     githubUrl: "https://github.com/hivanshhere/Freshmart_Grocery",
-    liveUrl: "",
+    liveUrl: "https://freshmart-grocery-suqy.onrender.com",
     image: "/images/freshmart.svg",
     featured: true,
   },

@@ -10,6 +10,12 @@ const points = [
 ];
 
 export default function About() {
+  const handlePointerMove = (event) => {
+    const rect = event.currentTarget.getBoundingClientRect();
+    event.currentTarget.style.setProperty("--mx", `${event.clientX - rect.left}px`);
+    event.currentTarget.style.setProperty("--my", `${event.clientY - rect.top}px`);
+  };
+
   return (
     <section id="about" className="border-t border-white/10 bg-panel/30">
       <div className="section-shell">
@@ -27,7 +33,8 @@ export default function About() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.35 }}
               transition={{ duration: 0.35, delay: index * 0.05 }}
-              className="rounded-md border border-line bg-ink/70 p-5 transition hover:border-cyan/60"
+              onPointerMove={handlePointerMove}
+              className="card-spotlight rounded-md border border-line bg-ink/70 p-5 transition hover:-translate-y-1 hover:border-cyan/60"
             >
               <Icon className="mb-4 text-cyan" size={24} aria-hidden="true" />
               <h3 className="font-display text-xl font-semibold">{title}</h3>
